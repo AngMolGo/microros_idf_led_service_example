@@ -1,0 +1,11 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "files.associations": {
+    "my_comp.h": "c",
+    "add_two_ints.h": "c",
+    "control_gpio_led.h": "c",
+    "control_gpio_led__struct.h": "c",
+    "stdio.h": "c"
+  },
+  "idf.flashType": "UART"
+}
